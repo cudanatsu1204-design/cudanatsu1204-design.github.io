@@ -4,53 +4,398 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Coda Website</title>
+<title>Codaのウェブサイト</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css">
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Zen Kaku Gothic New",sans-serif;
+}
+
+/* 黄色黒の背景 */
+
+body{
+
+background:
+repeating-linear-gradient(
+90deg,
+#ffd800 0 60px,
+#000 60px 120px);
+
+}
+
+/* 白いメイン画面 */
+
+.wrapper{
+
+width:min(1200px,92%);
+margin:40px auto;
+background:white;
+padding:30px;
+}
+
+/* ヘッダー */
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+margin-bottom:30px;
+
+}
+
+/* ロゴ */
+
+.logo{
+
+width:120px;
+height:120px;
+
+border:12px solid;
+
+border-image:
+repeating-linear-gradient(
+90deg,
+#ffd800 0 25px,
+black 25px 50px) 20;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:28px;
+font-weight:900;
+
+text-decoration:none;
+color:black;
+
+}
+
+/* タイトル */
+
+.title{
+
+text-align:right;
+
+}
+
+.title h1{
+
+font-size:48px;
+color:red;
+
+}
+
+.title p{
+
+font-size:18px;
+color:black;
+
+}
+
+/* 上段 */
+
+.top{
+
+display:grid;
+
+grid-template-columns:220px 1fr 300px;
+
+gap:30px;
+
+margin-bottom:40px;
+
+}
+
+/* SNS */
+
+.sns{
+
+border-left:10px solid red;
+padding-left:15px;
+
+}
+
+.sns h2{
+
+color:red;
+margin-bottom:15px;
+
+}
+
+.sns a{
+
+display:block;
+
+margin:10px 0;
+
+color:#0055ff;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+/* 説明 */
+
+.about h2{
+
+color:red;
+margin-bottom:10px;
+
+}
+
+.about p{
+
+line-height:1.8;
+
+}
+
+/* 右画像 */
+
+.hero{
+
+height:260px;
+
+border:12px solid;
+
+border-image:
+repeating-linear-gradient(
+90deg,
+#ffd800 0 25px,
+black 25px 50px) 20;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:22px;
+color:#666;
+
+}
+
+/* 下段 */
+
+.menu{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+/* 四角 */
+
+.card{
+
+text-decoration:none;
+
+color:black;
+
+}
+
+.image{
+
+height:220px;
+
+border:12px solid;
+
+border-image:
+repeating-linear-gradient(
+90deg,
+#ffd800 0 25px,
+black 25px 50px) 20;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:26px;
+
+margin-bottom:15px;
+
+transition:.3s;
+
+}
+
+.card h3{
+
+text-align:center;
+
+font-size:28px;
+
+color:red;
+
+}
+
+.card:hover .image{
+
+transform:scale(1.03);
+
+box-shadow:0 0 25px gold;
+
+}
+
+footer{
+
+margin-top:50px;
+
+text-align:center;
+
+color:#555;
+
+}
+
+@media(max-width:900px){
+
+.top{
+
+grid-template-columns:1fr;
+
+}
+
+.menu{
+
+grid-template-columns:1fr;
+
+}
+
+header{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.title{
+
+text-align:left;
+
+}
+
+}
+
+</style>
 
 </head>
 
 <body>
 
+<div class="wrapper">
+
 <header>
 
-<h1>Coda Website</h1>
+<a href="index.html" class="logo">
+LOGO
+</a>
 
-<p class="sub">
-Welcome to my world.
-</p>
+<div class="title">
 
-<nav>
+<h1>Codaのウェブサイト</h1>
 
-<a href="#">HOME</a>
+<p>Welcome to my Website.</p>
 
-<a href="#">PROFILE</a>
-
-<a href="#">GALLERY</a>
-
-<a href="#">PROJECT</a>
-
-<a href="#">CONTACT</a>
-
-</nav>
+</div>
 
 </header>
 
-<section class="main">
+<section class="top">
 
-<h2>♯うぃんうぃん♯</h2>
+<div class="sns">
+
+<h2>SNS</h2>
+
+<a href="#">X (Twitter)</a>
+
+<a href="#">YouTube</a>
+
+<a href="#">GitHub</a>
+
+<a href="#">Mail</a>
+
+</div>
+
+<div class="about">
+
+<h2>説明・概要</h2>
 
 <p>
 
-!!とりあえず色々な情報がてんこ盛り!!
+このホームページでは俺の情報が
+てんこ盛り
+めちゃ公開してます
 
 </p>
 
+</div>
+
+<div class="hero">
+
+メイン画像
+
+</div>
+
 </section>
+
+<section class="menu">
+
+<a href="#" class="card">
+
+<div class="image">
+
+文明のメンバー集
+
+</div>
+
+<h3>文明のしもべたち</h3>
+
+</a>
+
+<a href="#" class="card">
+
+<div class="image">
+
+どうでもいい情報
+
+</div>
+
+<h3>世間話</h3>
+
+</a>
+
+<a href="#" class="card">
+
+<div class="image">
+
+NEWS
+
+</div>
+
+<h3>情報</h3>
+
+</a>
+
+</section>
+
+<footer>
+
+© 2026 Coda Website
+
+</footer>
+
+</div>
 
 </body>
 </html>

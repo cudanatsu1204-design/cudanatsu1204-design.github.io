@@ -19,259 +19,171 @@ box-sizing:border-box;
 font-family:"Zen Kaku Gothic New",sans-serif;
 }
 
-/* 黄色黒の背景 */
-
 body{
 
 background:
 repeating-linear-gradient(
 90deg,
-#ffd800 0 60px,
-#000 60px 120px);
+#ffe600 0 55px,
+#000 55px 110px);
+
+padding:18px;
 
 }
 
-/* 白いメイン画面 */
+main{
 
-.wrapper{
+background:#fff;
 
-width:min(1200px,92%);
-margin:40px auto;
-background:white;
-padding:30px;
+max-width:430px;
+
+margin:auto;
+
+padding:20px;
+
 }
 
-/* ヘッダー */
+/* ---------- ヘッダー ---------- */
 
 header{
 
 display:flex;
-justify-content:space-between;
-align-items:flex-start;
-margin-bottom:30px;
+
+align-items:center;
+
+gap:18px;
+
+margin-bottom:25px;
 
 }
-
-/* ロゴ */
 
 .logo{
 
-width:120px;
-height:120px;
+width:90px;
 
-border:12px solid;
+height:90px;
 
-border-image:
-repeating-linear-gradient(
-90deg,
-#ffd800 0 25px,
-black 25px 50px) 20;
+border:3px dashed red;
+
+border-radius:50%;
 
 display:flex;
-align-items:center;
+
 justify-content:center;
 
-font-size:28px;
-font-weight:900;
+align-items:center;
 
 text-decoration:none;
-color:black;
 
-}
+color:red;
 
-/* タイトル */
-
-.title{
-
-text-align:right;
+font-weight:bold;
 
 }
 
 .title h1{
 
-font-size:48px;
+font-size:34px;
+
 color:red;
 
 }
 
 .title p{
 
-font-size:18px;
-color:black;
+color:#0066ff;
+
+font-size:14px;
 
 }
 
-/* 上段 */
+/* ---------- 説明 ---------- */
 
-.top{
+.about{
 
-display:grid;
-
-grid-template-columns:220px 1fr 300px;
-
-gap:30px;
-
-margin-bottom:40px;
+margin-bottom:35px;
 
 }
-
-/* SNS */
-
-.sns{
-
-border-left:10px solid red;
-padding-left:15px;
-
-}
-
-.sns h2{
-
-color:red;
-margin-bottom:15px;
-
-}
-
-.sns a{
-
-display:block;
-
-margin:10px 0;
-
-color:#0055ff;
-
-text-decoration:none;
-
-font-weight:bold;
-
-}
-
-/* 説明 */
 
 .about h2{
 
 color:red;
+
+font-size:34px;
+
 margin-bottom:10px;
 
 }
 
-.about p{
+.line{
 
-line-height:1.8;
+height:12px;
 
-}
+background:red;
 
-/* 右画像 */
-
-.hero{
-
-height:260px;
-
-border:12px solid;
-
-border-image:
-repeating-linear-gradient(
-90deg,
-#ffd800 0 25px,
-black 25px 50px) 20;
-
-display:flex;
-align-items:center;
-justify-content:center;
-
-font-size:22px;
-color:#666;
+margin:10px 0;
 
 }
 
-/* 下段 */
+/* ---------- メニュー ---------- */
 
-.menu{
+.grid{
 
 display:grid;
 
-grid-template-columns:repeat(3,1fr);
+grid-template-columns:1fr 1fr;
 
-gap:30px;
+gap:30px 25px;
+
+margin-bottom:45px;
 
 }
 
-/* 四角 */
+.item{
 
-.card{
+text-align:center;
 
-text-decoration:none;
+}
 
-color:black;
+.item h3{
+
+color:red;
+
+margin-bottom:8px;
+
+font-size:26px;
 
 }
 
 .image{
 
-height:220px;
+aspect-ratio:1;
 
-border:12px solid;
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:18px;
+
+color:red;
+
+border:10px solid;
 
 border-image:
 repeating-linear-gradient(
 90deg,
-#ffd800 0 25px,
-black 25px 50px) 20;
+#ffe600 0 18px,
+#000 18px 36px) 10;
+
+}
+
+/* ---------- リンク ---------- */
+
+.links{
 
 display:flex;
-align-items:center;
-justify-content:center;
-
-font-size:26px;
-
-margin-bottom:15px;
-
-transition:.3s;
-
-}
-
-.card h3{
-
-text-align:center;
-
-font-size:28px;
-
-color:red;
-
-}
-
-.card:hover .image{
-
-transform:scale(1.03);
-
-box-shadow:0 0 25px gold;
-
-}
-
-footer{
-
-margin-top:50px;
-
-text-align:center;
-
-color:#555;
-
-}
-
-@media(max-width:900px){
-
-.top{
-
-grid-template-columns:1fr;
-
-}
-
-.menu{
-
-grid-template-columns:1fr;
-
-}
-
-header{
 
 flex-direction:column;
 
@@ -279,11 +191,45 @@ gap:20px;
 
 }
 
-.title{
+.links a{
 
-text-align:left;
+display:block;
+
+text-decoration:none;
+
+text-align:center;
+
+padding:20px;
+
+font-size:24px;
+
+color:red;
+
+background:#fff;
 
 }
+
+.black{
+
+border:12px solid #000;
+
+}
+
+.yellow{
+
+border:12px solid #ffe600;
+
+}
+
+footer{
+
+margin-top:30px;
+
+text-align:center;
+
+font-size:14px;
+
+color:#555;
 
 }
 
@@ -293,97 +239,105 @@ text-align:left;
 
 <body>
 
-<div class="wrapper">
+<main>
 
 <header>
 
 <a href="index.html" class="logo">
-LOGO
+
+ロゴ
+
 </a>
 
 <div class="title">
 
 <h1>Codaのウェブサイト</h1>
 
-<p>Welcome to my Website.</p>
+<p>Creative Website</p>
 
 </div>
 
 </header>
 
-<section class="top">
+<section class="about">
 
-<div class="sns">
+<h2>暇さえあれば色々情報をたっぷり出してくるウェブサイト。</h2>
 
-<h2>SNS</h2>
+<div class="line"></div>
 
-<a href="#">X (Twitter)</a>
+<div class="line"></div>
 
-<a href="#">YouTube</a>
+</section>
 
-<a href="#">GitHub</a>
+<section class="grid">
 
-<a href="#">Mail</a>
+<div class="item">
 
-</div>
+<h3>イラスト集</h3>
 
-<div class="about">
+<div class="image">
 
-<h2>説明・概要</h2>
-
-<p>
-
-このホームページでは俺の情報が
-てんこ盛り
-めちゃ公開してます
-
-</p>
+画像貼り付け
 
 </div>
 
-<div class="hero">
+</div>
 
-メイン画像
+<div class="item">
+
+<h3>メンバー</h3>
+
+<div class="image">
+
+画像貼り付け
+
+</div>
+
+</div>
+
+<div class="item">
+
+<h3>情報</h3>
+
+<div class="image">
+
+画像貼り付け
+
+</div>
+
+</div>
+
+<div class="item">
+
+<h3>その他</h3>
+
+<div class="image">
+
+画像貼り付け
+
+</div>
 
 </div>
 
 </section>
 
-<section class="menu">
+<section class="links">
 
-<a href="#" class="card">
+<a href="#" class="black">
 
-<div class="image">
-
-文明のメンバー集
-
-</div>
-
-<h3>文明のしもべたち</h3>
+X（旧Twitter）
 
 </a>
 
-<a href="#" class="card">
+<a href="#" class="yellow">
 
-<div class="image">
-
-どうでもいい情報
-
-</div>
-
-<h3>世間話</h3>
+メールアドレス
 
 </a>
 
-<a href="#" class="card">
+<a href="#" class="black">
 
-<div class="image">
-
-NEWS
-
-</div>
-
-<h3>情報</h3>
+GitHub
 
 </a>
 
@@ -391,11 +345,11 @@ NEWS
 
 <footer>
 
-© 2026 Coda Website
+© Coda Website
 
 </footer>
 
-</div>
+</main>
 
 </body>
 </html>

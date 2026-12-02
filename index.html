@@ -1,261 +1,91 @@
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOICE OF CIVILIZATION</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: #202C39;
-  background: #F4F6F8;
-}
+<header class="header">
+  <div class="brand">
+    <h1>VOICE OF CIVILIZATION</h1>
+    <p>INDEPENDENT INTERNATIONAL NEWS NETWORK</p>
+  </div>
 
-.site-header {
-  background: #10263D;
-  color: white;
-}
+  <nav class="navigation">
+    <a href="#home">HOME</a>
+    <a href="#latest">LATEST NEWS</a>
+    <a href="#world">WORLD</a>
+    <a href="#politics">POLITICS</a>
+    <a href="#beyond">BEYOND</a>
+    <a href="#special">SPECIAL REPORT</a>
+  </nav>
+</header>
 
-.header-inner {
-  max-width: 1200px;
-  margin: auto;
-  padding: 28px 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
+<main id="home">
 
-.brand h1 {
-  font-size: clamp(22px, 3vw, 34px);
-  letter-spacing: 1px;
-}
+  <div class="breaking">
+    <strong>BREAKING NEWS</strong>
+    <span>Reports from across civilizations.</span>
+  </div>
 
-.brand p {
-  font-size: 10px;
-  margin-top: 8px;
-  color: #B8C9D8;
-  letter-spacing: 2px;
-}
+  <section class="hero">
+    <img
+      src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400"
+      alt="Universe">
 
-.header-info {
-  font-size: 10px;
-  color: #B8C9D8;
-}
+    <div class="hero-content">
+      <span>WORLD EXCLUSIVE / BEYOND</span>
+      <h2>A NEW ERA OF CIVILIZATION</h2>
+      <p>
+        The boundaries between worlds are changing.
+        Discover the latest developments from across civilizations.
+      </p>
+      <a href="#special">READ FULL STORY →</a>
+    </div>
+  </section>
 
-.navigation {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  border-top: 1px solid #34485B;
-}
+  <section id="latest" class="news-section">
+    <h2>LATEST NEWS</h2>
 
-.navigation a {
-  color: white;
-  text-decoration: none;
-  padding: 16px 20px;
-  font-size: 12px;
-}
+    <div class="news-grid">
 
-.navigation a:hover {
-  background: #29435D;
-}
+      <article id="politics">
+        <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=700" alt="Politics">
+        <span>POLITICS</span>
+        <h3>International diplomacy enters a new chapter</h3>
+      </article>
 
-.container {
-  max-width: 1200px;
-  margin: auto;
-  padding: 24px;
-}
+      <article id="world">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700" alt="Economy">
+        <span>ECONOMY</span>
+        <h3>Global markets face a period of transformation</h3>
+      </article>
 
-.breaking {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  background: white;
-  padding: 14px;
-  margin-bottom: 24px;
-  border-left: 4px solid #C53C43;
-  font-size: 13px;
-}
+      <article id="beyond">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=700" alt="Beyond">
+        <span>BEYOND</span>
+        <h3>New discoveries emerge from an unknown civilization</h3>
+      </article>
 
-.breaking span {
-  color: #C53C43;
-  font-weight: bold;
-}
+    </div>
+  </section>
 
-.hero {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  background: white;
-  margin-bottom: 50px;
-}
+  <section id="special" class="special">
+    <h2>SPECIAL REPORT</h2>
+    <p>Stories that shape civilizations.</p>
+  </section>
 
-.hero-image img {
-  width: 100%;
-  height: 100%;
-  min-height: 320px;
-  object-fit: cover;
-  display: block;
-}
+</main>
 
-.hero-content {
-  padding: 35px;
-  align-self: center;
-}
+<footer>
+  <h2>VOICE OF CIVILIZATION</h2>
+  <p>INDEPENDENT INTERNATIONAL NEWS NETWORK</p>
+  <p>© 2026 VOICE OF CIVILIZATION</p>
+</footer>
 
-.category {
-  color: #B33A40;
-  font-size: 11px;
-  font-weight: bold;
-}
-
-.hero-content h2 {
-  font-size: clamp(25px, 3vw, 38px);
-  line-height: 1.2;
-  margin: 18px 0;
-}
-
-.hero-content p {
-  color: #687687;
-  line-height: 1.8;
-  font-size: 14px;
-}
-
-.read-more {
-  display: inline-block;
-  margin-top: 24px;
-  color: #173B5C;
-  font-size: 12px;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.news-section {
-  margin-bottom: 55px;
-}
-
-.section-heading {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  border-bottom: 2px solid #173B5C;
-  padding-bottom: 12px;
-  margin-bottom: 24px;
-}
-
-.section-heading h2 {
-  font-size: 23px;
-}
-
-.section-heading span {
-  color: #778391;
-  font-size: 10px;
-}
-
-.news-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.news-card {
-  background: white;
-  padding-bottom: 18px;
-  min-width: 0;
-}
-
-.news-card img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  display: block;
-}
-
-.news-card span,
-.news-card h3 {
-  display: block;
-  margin: 14px 16px 0;
-}
-
-.news-card span {
-  color: #B33A40;
-  font-size: 10px;
-  font-weight: bold;
-}
-
-.news-card h3 {
-  font-size: 17px;
-  line-height: 1.5;
-}
-
-.special-section {
-  background: #173B5C;
-  color: white;
-  padding: 40px;
-  margin-bottom: 40px;
-}
-
-.special-section p {
-  margin-top: 12px;
-  color: #D2DDE7;
-}
-
-.site-footer {
-  background: #10263D;
-  color: white;
-  padding: 40px 24px;
-  text-align: center;
-}
-
-.site-footer p {
-  font-size: 11px;
-  margin-top: 12px;
-  color: #B8C9D8;
-}
-
-@media (max-width: 700px) {
-  .header-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .header-info {
-    display: none;
-  }
-
-  .navigation {
-    justify-content: flex-start;
-  }
-
-  .navigation a {
-    padding: 12px;
-    font-size: 10px;
-  }
-
-  .container {
-    padding: 14px;
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-image img {
-    min-height: 200px;
-    max-height: 300px;
-  }
-
-  .hero-content {
-    padding: 24px;
-  }
-
-  .news-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .breaking {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 6px;
-  }
-}
+</body>
+</html>

@@ -1,355 +1,261 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Codaのウェブサイト</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
-
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:"Zen Kaku Gothic New",sans-serif;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-
-background:
-repeating-linear-gradient(
-90deg,
-#ffe600 0 55px,
-#000 55px 110px);
-
-padding:18px;
-
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #202C39;
+  background: #F4F6F8;
 }
 
-main{
-
-background:#fff;
-
-max-width:430px;
-
-margin:auto;
-
-padding:20px;
-
+.site-header {
+  background: #10263D;
+  color: white;
 }
 
-/* ---------- ヘッダー ---------- */
-
-header{
-
-display:flex;
-
-align-items:center;
-
-gap:18px;
-
-margin-bottom:25px;
-
+.header-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 28px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
 }
 
-.logo{
-
-width:90px;
-
-height:90px;
-
-border:3px dashed red;
-
-border-radius:50%;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-text-decoration:none;
-
-color:red;
-
-font-weight:bold;
-
+.brand h1 {
+  font-size: clamp(22px, 3vw, 34px);
+  letter-spacing: 1px;
 }
 
-.title h1{
-
-font-size:34px;
-
-color:red;
-
+.brand p {
+  font-size: 10px;
+  margin-top: 8px;
+  color: #B8C9D8;
+  letter-spacing: 2px;
 }
 
-.title p{
-
-color:#0066ff;
-
-font-size:14px;
-
+.header-info {
+  font-size: 10px;
+  color: #B8C9D8;
 }
 
-/* ---------- 説明 ---------- */
-
-.about{
-
-margin-bottom:35px;
-
+.navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  border-top: 1px solid #34485B;
 }
 
-.about h2{
-
-color:red;
-
-font-size:34px;
-
-margin-bottom:10px;
-
+.navigation a {
+  color: white;
+  text-decoration: none;
+  padding: 16px 20px;
+  font-size: 12px;
 }
 
-.line{
-
-height:12px;
-
-background:red;
-
-margin:10px 0;
-
+.navigation a:hover {
+  background: #29435D;
 }
 
-/* ---------- メニュー ---------- */
-
-.grid{
-
-display:grid;
-
-grid-template-columns:1fr 1fr;
-
-gap:30px 25px;
-
-margin-bottom:45px;
-
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
 }
 
-.item{
-
-text-align:center;
-
+.breaking {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  padding: 14px;
+  margin-bottom: 24px;
+  border-left: 4px solid #C53C43;
+  font-size: 13px;
 }
 
-.item h3{
-
-color:red;
-
-margin-bottom:8px;
-
-font-size:26px;
-
+.breaking span {
+  color: #C53C43;
+  font-weight: bold;
 }
 
-.image{
-
-aspect-ratio:1;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-font-size:18px;
-
-color:red;
-
-border:10px solid;
-
-border-image:
-repeating-linear-gradient(
-90deg,
-#ffe600 0 18px,
-#000 18px 36px) 10;
-
+.hero {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  background: white;
+  margin-bottom: 50px;
 }
 
-/* ---------- リンク ---------- */
-
-.links{
-
-display:flex;
-
-flex-direction:column;
-
-gap:20px;
-
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+  display: block;
 }
 
-.links a{
-
-display:block;
-
-text-decoration:none;
-
-text-align:center;
-
-padding:20px;
-
-font-size:24px;
-
-color:red;
-
-background:#fff;
-
+.hero-content {
+  padding: 35px;
+  align-self: center;
 }
 
-.black{
-
-border:12px solid #000;
-
+.category {
+  color: #B33A40;
+  font-size: 11px;
+  font-weight: bold;
 }
 
-.yellow{
-
-border:12px solid #ffe600;
-
+.hero-content h2 {
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 1.2;
+  margin: 18px 0;
 }
 
-footer{
-
-margin-top:30px;
-
-text-align:center;
-
-font-size:14px;
-
-color:#555;
-
+.hero-content p {
+  color: #687687;
+  line-height: 1.8;
+  font-size: 14px;
 }
 
-</style>
+.read-more {
+  display: inline-block;
+  margin-top: 24px;
+  color: #173B5C;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
 
-</head>
+.news-section {
+  margin-bottom: 55px;
+}
 
-<body>
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid #173B5C;
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+}
 
-<main>
+.section-heading h2 {
+  font-size: 23px;
+}
 
-<header>
+.section-heading span {
+  color: #778391;
+  font-size: 10px;
+}
 
-<a href="index.html" class="logo">
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
 
-ロゴ
+.news-card {
+  background: white;
+  padding-bottom: 18px;
+  min-width: 0;
+}
 
-</a>
+.news-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
 
-<div class="title">
+.news-card span,
+.news-card h3 {
+  display: block;
+  margin: 14px 16px 0;
+}
 
-<h1>Codaのウェブサイト</h1>
+.news-card span {
+  color: #B33A40;
+  font-size: 10px;
+  font-weight: bold;
+}
 
-<p>Creative Website</p>
+.news-card h3 {
+  font-size: 17px;
+  line-height: 1.5;
+}
 
-</div>
+.special-section {
+  background: #173B5C;
+  color: white;
+  padding: 40px;
+  margin-bottom: 40px;
+}
 
-</header>
+.special-section p {
+  margin-top: 12px;
+  color: #D2DDE7;
+}
 
-<section class="about">
+.site-footer {
+  background: #10263D;
+  color: white;
+  padding: 40px 24px;
+  text-align: center;
+}
 
-<h2>暇さえあれば色々情報をたっぷり出してくるウェブサイト。</h2>
+.site-footer p {
+  font-size: 11px;
+  margin-top: 12px;
+  color: #B8C9D8;
+}
 
-<div class="line"></div>
+@media (max-width: 700px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 
-<div class="line"></div>
+  .header-info {
+    display: none;
+  }
 
-</section>
+  .navigation {
+    justify-content: flex-start;
+  }
 
-<section class="grid">
+  .navigation a {
+    padding: 12px;
+    font-size: 10px;
+  }
 
-<div class="item">
+  .container {
+    padding: 14px;
+  }
 
-<h3>イラスト集</h3>
+  .hero {
+    grid-template-columns: 1fr;
+  }
 
-<div class="image">
+  .hero-image img {
+    min-height: 200px;
+    max-height: 300px;
+  }
 
-画像貼り付け
+  .hero-content {
+    padding: 24px;
+  }
 
-</div>
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
 
-</div>
-
-<div class="item">
-
-<h3>メンバー</h3>
-
-<div class="image">
-
-画像貼り付け
-
-</div>
-
-</div>
-
-<div class="item">
-
-<h3>情報</h3>
-
-<div class="image">
-
-画像貼り付け
-
-</div>
-
-</div>
-
-<div class="item">
-
-<h3>その他</h3>
-
-<div class="image">
-
-画像貼り付け
-
-</div>
-
-</div>
-
-</section>
-
-<section class="links">
-
-<a href="#" class="black">
-
-X（旧Twitter）
-
-</a>
-
-<a href="#" class="yellow">
-
-メールアドレス
-
-</a>
-
-<a href="#" class="black">
-
-GitHub
-
-</a>
-
-</section>
-
-<footer>
-
-© Coda Website
-
-</footer>
-
-</main>
-
-</body>
-</html>
+  .breaking {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+}
